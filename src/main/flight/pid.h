@@ -51,7 +51,7 @@
 
 // Full iterm suppression in setpoint mode at high-passed setpoint rate > 40deg/sec
 #define ITERM_RELAX_SETPOINT_THRESHOLD 40.0f
-#define ITERM_RELAX_CUTOFF_DEFAULT 15
+#define ITERM_RELAX_CUTOFF_DEFAULT 30
 
 // Anti gravity I constant
 #define ANTIGRAVITY_KI 0.34f; // if AG gain is 6, about 6 times iTerm will be added
@@ -59,14 +59,14 @@
 #define ITERM_ACCELERATOR_GAIN_OFF 0
 #define ITERM_ACCELERATOR_GAIN_MAX 250
 
-#define PID_ROLL_DEFAULT  { 45, 80, 40, 120 }
-#define PID_PITCH_DEFAULT { 47, 84, 46, 125 }
-#define PID_YAW_DEFAULT   { 45, 80,  0, 120 }
-#define D_MIN_DEFAULT     { 30, 34, 0 }
+#define PID_ROLL_DEFAULT  { 43, 92, 32, 127 }
+#define PID_PITCH_DEFAULT { 45, 92, 32, 137 }
+#define PID_YAW_DEFAULT   { 45, 100,  0, 125 }
+#define D_MIN_DEFAULT     { 20, 20, 0 }
 
 #define DTERM_LPF1_DYN_MIN_HZ_DEFAULT 75
 #define DTERM_LPF1_DYN_MAX_HZ_DEFAULT 150
-#define DTERM_LPF2_HZ_DEFAULT 150
+#define DTERM_LPF2_HZ_DEFAULT 180
 
 #define TPA_MAX 100
 
